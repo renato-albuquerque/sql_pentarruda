@@ -125,16 +125,17 @@ Canvas Model <br>
 [Repositório GitHub, scripts para popular o bd.](https://github.com/kfreitasdev/Treinamento_sql) <br>
 Obs.: Abrir Docker >> Start container referente a imagem: sql_pentarruda <br>
 
-No Dbeaver,  database "treinamento", criar schema oltp. <br>
-`CREATE SCHEMA oltp`
+No Dbeaver,  database "treinamento2", foi utilizado como bd de produção: schema `public`. <br>
+Obs.: Poderia ser criado schema: `oltp`. <br>
 
-Baixar arquivo no caminho: <br> 
+1. Baixar arquivo no caminho: <br> 
 GitHub / Treinamento_sql / scripts_sql / scripts_ddl_criacao_de_tabelas.sql <br> 
 
-Criar as tabelas: Rodar arquivo: scripts_ddl_criacao_de_tabelas.sql <br> 
+2. Criar as tabelas: Rodar arquivo: scripts_ddl_criacao_de_tabelas.sql <br> 
 
-Baixar arquivo no caminho: <br> 
+3. Baixar arquivo no caminho: <br> 
 GitHub / Treinamento_sql / scripts_sql / scripts_insert_tabelas.sql <br> 
 
-Popular as tabelas (Inserir os dados): Rodar arquivo: scripts_insert_tabelas.sql <br> 
-
+4. Popular as tabelas (Inserir os dados): Rodar arquivo: scripts_insert_tabelas.sql <br> 
+Obs.: Retirar de comentário (--) linha de código abaixo, para não ocorrer erro no INSERT INTO da tabela `payment`: <br>
+`set timezone = 'Europe/Minsk';` <br>
