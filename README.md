@@ -139,3 +139,22 @@ GitHub / Treinamento_sql / scripts_sql / scripts_insert_tabelas.sql <br>
 4. Popular as tabelas (Inserir os dados): Rodar arquivo: scripts_insert_tabelas.sql <br> 
 Obs.: Retirar de comentário (--) linha de código abaixo, para não ocorrer erro no INSERT INTO da tabela `payment`: <br>
 `set timezone = 'Europe/Minsk';` <br>
+
+## Conectar Banco de Dados no SQL Power Architect
+Passos: <br>
+Conexões >> Adicionar conexão >> Nova conexão <br>
+Preencher campos: <br>
+Nome da conexão: DW_LOCADORA <br>
+Tipo do banco de dados: PostgreSQL <br>
+Hostname/Port/Database: localhost/5436/treinamento <br>
+Nome do usuário: postgres <br>
+Senha: *** <br>
+Testar conexão <br>
+OK <br>
+
+Obs.: <br>
+Caso ocorra falha na conexão, realizar os passos abaixo:
+Atualizar/Adicionar o driver JDBC mais recente, disponível em https://jdbc.postgresql.org/download/ <br>
+File >> User Preferences >> Local Drivers JDBC >> PostgreSQL >> Adicionar JAR <br>
+Fechar SQL Power Architect. <br>
+Abrir SQL Power Architect. <br>
