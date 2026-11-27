@@ -146,7 +146,7 @@ Conexões >> Adicionar conexão >> Nova conexão <br>
 Preencher campos: <br>
 Nome da conexão: DW_LOCADORA <br>
 Tipo do banco de dados: PostgreSQL <br>
-Hostname/Port/Database: localhost/5436/treinamento <br>
+Hostname/Port/Database: localhost/5436/treinamento2 <br>
 Nome do usuário: postgres <br>
 Senha: *** <br>
 Testar conexão <br>
