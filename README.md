@@ -154,7 +154,7 @@ OK <br>
 
 Obs.: <br>
 Caso ocorra falha na conexão, realizar os passos abaixo:
-Atualizar/Adicionar o driver JDBC mais recente, disponível em https://jdbc.postgresql.org/download/ <br>
-File >> User Preferences >> Local Drivers JDBC >> PostgreSQL >> Adicionar JAR <br>
+Baixar o driver JDBC mais recente, disponível em https://jdbc.postgresql.org/download/ <br>
+File >> User Preferences >> Local Drivers JDBC >> PostgreSQL >> Adicionar JAR >> Buscar por arquivo, ex.: postgresql-42.7.15 <br>
 Fechar SQL Power Architect. <br>
 Abrir SQL Power Architect. <br>
