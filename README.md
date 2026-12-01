@@ -180,4 +180,7 @@ END $$; -- Finaliza o bloco de código DO
 -- Resultado: Tabelas com dados populados na camada staging.
 ```
 
+# Data Warehouse
+
+## Dimensão Tempo
 
