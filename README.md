@@ -158,3 +158,10 @@ Baixar o driver JDBC mais recente, disponível em https://jdbc.postgresql.org/do
 File >> User Preferences >> Local Drivers JDBC >> PostgreSQL >> Adicionar JAR >> Buscar por arquivo, ex.: postgresql-42.7.15 <br>
 Fechar SQL Power Architect. <br>
 Abrir SQL Power Architect. <br>
+
+## Criação da Staging Area (Raw data)
+
+```
+-- Criação do schema staging
+CREATE SCHEMA IF NOT EXISTS staging;
+```
