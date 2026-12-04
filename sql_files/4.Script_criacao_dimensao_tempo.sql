@@ -1,3 +1,29 @@
+-- Criação do schema dw
+CREATE SCHEMA IF NOT EXISTS dw;
+
+-- dim_tempo:
+
+-- Create sequence
+CREATE SEQUENCE dw.dim_tempo_id_seq
+INCREMENT BY 1
+NO MINVALUE 
+NO MAXVALUE 
+START 1
+;
+
+-- Create table dw.dim_tempo
+CREATE TABLE dw.dim_tempo (
+    sk_tempo integer PRIMARY KEY NOT NULL DEFAULT nextval('dw.dim_tempo_id_seq'),
+    dt_referencia DATE NOT NULL,
+    dia INT NOT NULL,
+    mes INT NOT NULL,
+    ano INT NOT NULL,
+    nome_dia VARCHAR(10) NOT NULL,
+    nome_mes VARCHAR(15) NOT NULL,
+    trimestre INT NOT NULL,
+    eh_fim_de_semana BOOLEAN NOT NULL
+);
+
 -- Início do bloco DO, que permite a execução de procedimentos anônimos no PostgreSQL.
 DO $$ 
 
@@ -56,5 +82,8 @@ BEGIN
 -- Fim do bloco de comandos.
 END $$;
 
+
+-- Checar dados na tabela:
+SELECT * FROM dw.dim_tempo dt ;
 
 

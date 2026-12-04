@@ -183,4 +183,6 @@ END $$; -- Finaliza o bloco de código DO
 # Data Warehouse
 
 ## Dimensão Tempo
+[Passos no arquivo SQL.](sql_files/4.Script_criacao_dimensao_tempo.sql)
+
 
