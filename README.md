@@ -182,7 +182,9 @@ END $$; -- Finaliza o bloco de código DO
 
 # Data Warehouse
 
-## Dimensão Tempo
-[Passos no arquivo SQL.](sql_files/4.Script_criacao_dimensao_tempo.sql)
+## Dimensão Tempo (CREATE TABLE & INSERT INTO)
+[Passos no arquivo SQL: 4.Script_criacao_dimensao_tempo_dw.sql](sql_files/4.Script_criacao_dimensao_tempo_dw.sql)
 
+## Dimensões: Ator, Filme, Loja, Cliente, Fato (CREATE TABLE)
+[Passos no arquivo SQL: 5.scripts_ddl_criacao_demais_dimensoes_fato_dw.sql](sql_files/5.scripts_ddl_criacao_demais_dimensoes_fato_dw.sql)
 
