@@ -189,7 +189,7 @@ END $$; -- Finaliza o bloco de código DO
 [Passos no arquivo SQL: 5.scripts_ddl_criacao_demais_dimensoes_fato_dw.sql](sql_files/5.scripts_ddl_criacao_demais_dimensoes_fato_dw.sql)
 
 ## Dimensões: Ator, Filme, Loja, Cliente, Fato (INSERT INTO)
-[Passos no arquivo SQL: 5.scripts_ddl_criacao_demais_dimensoes_fato_dw.sql](sql_files/5.scripts_ddl_criacao_demais_dimensoes_fato_dw.sql)
+[Passos no arquivo SQL: 6.scripts_ddl_criacao_demais_dimensoes_fato_dw.sql](sql_files/6.%20scripts_ddl_insert_tabelas_dw.sql)
 
 Observações sobre a modelagem na camada dw (Joins entre as tabelas). <br>
 
