@@ -193,25 +193,21 @@ END $$; -- Finaliza o bloco de código DO
 
 Observações sobre a modelagem na camada dw (Joins entre as tabelas). <br>
 
-`dim_ator` <br>
-Apenas tabelas da staging.actor. <br>
+`dim_ator`: Apenas tabelas da staging.actor. <br>
 
-`dim_cliente` <br>
-JOIN (inner join) entre as tabelas: <br>
+`dim_cliente`: JOIN (inner join) entre as tabelas: <br>
 - staging.customer (cus)
 - staging.address (a) 
 - staging.city (ci)
 - staging.country (co)
 
-`dim_flime` <br>
-JOIN (inner join) entre as tabelas: <br>
+`dim_flime`: JOIN (inner join) entre as tabelas: <br>
 - staging.film (f)
 - staging.film_category (fc) 
 - staging.language (la)
 - staging.category_id (cat)
 
-`dim_loja` <br>
-JOIN (inner join) entre as tabelas: <br>
+`dim_loja`: JOIN (inner join) entre as tabelas: <br>
 - staging.store (s)
 - staging.address (a) 
 - staging.city (ci)
