@@ -214,5 +214,19 @@ Observações sobre a modelagem na camada dw (Joins entre as tabelas). <br>
 - staging.country (co)
 - staging.staff (st)
 
+`Fato, ft_aluguel_filmes`: JOIN (inner join) entre as tabelas: <br>
+- staging.rental 
+- staging.customer
+- staging.inventory
+- staging.store
+- staging.film
+- staging.film_actor
+- staging.actor
+- staging.payment
+- dw.dim_tempo
+- dw.dim_cliente (Retornar o sk)
+- dw.dim_loja (Retornar o sk)
+- dw.dim_filme (Retornar o sk)
+- dw.dim_ator (Retornar o sk)
 
 
