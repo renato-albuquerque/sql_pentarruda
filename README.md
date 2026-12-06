@@ -223,7 +223,7 @@ Observações sobre a modelagem na camada dw (Joins entre as tabelas). <br>
 - staging.film_actor
 - staging.actor
 - staging.payment
-- dw.dim_tempo
+- dw.dim_tempo (dt1, dt2)
 - dw.dim_cliente (Retornar o sk)
 - dw.dim_loja (Retornar o sk)
 - dw.dim_filme (Retornar o sk)
