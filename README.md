@@ -230,15 +230,6 @@ Observações sobre a modelagem na camada dw (Joins entre as tabelas). <br>
 - dw.dim_ator (Retornar o sk)
 
 ## Stored Procedure (Automatizar a carga)
-[Passos no arquivo SQL: ](sql_files/)
-
-Desenvolvimento das procedures abaixo:
-- truncar_staging();
-- carregar_staging();
-- truncar_dw();
-- carregar_dw()
-
-## Stored Procedures (automatização da carga)
 
 Os scripts SQL estão em [`sql_files/7.scripts_lab_procedures.sql`](sql_files/7.scripts_lab_procedures.sql). <br>
 
