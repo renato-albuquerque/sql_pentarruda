@@ -229,4 +229,34 @@ Observações sobre a modelagem na camada dw (Joins entre as tabelas). <br>
 - dw.dim_filme (Retornar o sk)
 - dw.dim_ator (Retornar o sk)
 
+## Stored Procedure (Automatizar a carga)
+[Passos no arquivo SQL: ](sql_files/)
+
+Desenvolvimento das procedures abaixo:
+- truncar_staging();
+- carregar_staging();
+- truncar_dw();
+- carregar_dw()
+
+## Stored Procedures (automatização da carga)
+
+Os scripts SQL estão em [`sql_files/7.scripts_lab_procedures.sql`](sql_files/7.scripts_lab_procedures.sql). <br>
+
+Foram desenvolvidas quatro procedures, executadas nesta ordem: <br>
+
+| Ordem | Procedure            | Descrição                                      |
+|-------|----------------------|------------------------------------------------|
+| 1     | `truncar_staging()`  | Limpa as tabelas da área de staging            |
+| 2     | `carregar_staging()` | Carrega os dados de origem na staging          |
+| 3     | `truncar_dw()`       | Limpa as tabelas do Data Warehouse             |
+| 4     | `carregar_dw()`      | Carrega os dados da staging no Data Warehouse  |
+
+Execução: <br>
+
+```sql
+CALL truncar_staging();
+CALL carregar_staging();
+CALL truncar_dw();
+CALL carregar_dw();
+```
 
