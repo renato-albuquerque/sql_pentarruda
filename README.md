@@ -112,7 +112,7 @@ Ferramenta gráfica e de código aberto voltada para a modelagem de bancos de da
 Outra ferramenta para modelagem de dados: <br>
 [https://dbdiagram.io/home](https://dbdiagram.io/home)
 
-## Levantamento de Requisitos
+## 4. Levantamento de Requisitos
 Módulo 2. <br>
 Canvas Model <br>
 1. Etapa Pessoas: Identificar Objetivos, Metas, Fórmulas, Envolvidos, Ações.
@@ -121,7 +121,9 @@ Canvas Model <br>
 4. Pré homologação dos dados (Dados Área x TI).
 5. 5W2H
 
-## Popular Banco de Dados
+## 5. Banco de Dados de Produção 
+
+### Popular Banco de Dados
 [Repositório GitHub, scripts para popular o bd.](https://github.com/kfreitasdev/Treinamento_sql) <br>
 Obs.: Abrir Docker >> Start container referente a imagem: sql_pentarruda <br>
 
@@ -140,7 +142,7 @@ GitHub / Treinamento_sql / scripts_sql / scripts_insert_tabelas.sql <br>
 Obs.: Retirar de comentário (--) linha de código abaixo, para não ocorrer erro no INSERT INTO da tabela `payment`: <br>
 `set timezone = 'Europe/Minsk';` <br>
 
-## Conectar Banco de Dados no SQL Power Architect
+### Conectar Banco de Dados no SQL Power Architect
 Passos: <br>
 Conexões >> Adicionar conexão >> Nova conexão <br>
 Preencher campos: <br>
@@ -159,7 +161,7 @@ File >> User Preferences >> Local Drivers JDBC >> PostgreSQL >> Adicionar JAR >>
 Fechar SQL Power Architect. <br>
 Abrir SQL Power Architect. <br>
 
-## Criação da Staging Area (Raw data)
+## 6. Staging Area (Raw data)
 
 ```
 -- Criação do schema staging
@@ -180,15 +182,15 @@ END $$; -- Finaliza o bloco de código DO
 -- Resultado: Tabelas com dados populados na camada staging.
 ```
 
-# Data Warehouse
+## 7. Data Warehouse
 
-## Dimensão Tempo (CREATE TABLE & INSERT INTO)
+### Dimensão Tempo (CREATE TABLE & INSERT INTO)
 [Passos no arquivo SQL: 4.Script_criacao_dimensao_tempo_dw.sql](sql_files/4.Script_criacao_dimensao_tempo_dw.sql)
 
-## Dimensões: Ator, Filme, Loja, Cliente, Fato (CREATE TABLE)
+### Dimensões: Ator, Filme, Loja, Cliente, Fato (CREATE TABLE)
 [Passos no arquivo SQL: 5.scripts_ddl_criacao_demais_dimensoes_fato_dw.sql](sql_files/5.scripts_ddl_criacao_demais_dimensoes_fato_dw.sql)
 
-## Dimensões: Ator, Filme, Loja, Cliente, Fato (INSERT INTO)
+### Dimensões: Ator, Filme, Loja, Cliente, Fato (INSERT INTO)
 [Passos no arquivo SQL: 6.scripts_ddl_criacao_demais_dimensoes_fato_dw.sql](sql_files/6.%20scripts_ddl_insert_tabelas_dw.sql)
 
 Observações sobre a modelagem na camada dw (Joins entre as tabelas). <br>
@@ -229,7 +231,7 @@ Observações sobre a modelagem na camada dw (Joins entre as tabelas). <br>
 - dw.dim_filme (Retornar o sk)
 - dw.dim_ator (Retornar o sk)
 
-## Stored Procedure (Automatizar a carga)
+### Stored Procedure (Automatizar a carga)
 
 Os scripts SQL estão em [`sql_files/7.scripts_lab_procedures.sql`](sql_files/7.scripts_lab_procedures.sql). <br>
 
