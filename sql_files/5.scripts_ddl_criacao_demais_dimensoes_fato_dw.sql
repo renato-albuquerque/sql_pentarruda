@@ -120,6 +120,40 @@ ON UPDATE NO ACTION
 NOT DEFERRABLE;
 
 
+-- Foreign Key (dim_tempo x ft_aluguel_filmes)
+
+-- 1. Adicionar as colunas na fato
+ALTER TABLE dw.ft_aluguel_filmes
+    ADD COLUMN sk_tempo_locacao integer,
+    ADD COLUMN sk_tempo_devolucao integer;
+
+-- 2. Popular as colunas a partir das datas existentes
+UPDATE dw.ft_aluguel_filmes f
+SET sk_tempo_locacao = t.sk_tempo
+FROM dw.dim_tempo t
+WHERE t.dt_referencia = f.dt_locacao;
+
+UPDATE dw.ft_aluguel_filmes f
+SET sk_tempo_devolucao = t.sk_tempo
+FROM dw.dim_tempo t
+WHERE t.dt_referencia = f.dt_devolucao;
+
+-- 3. Criar as constraints
+ALTER TABLE dw.ft_aluguel_filmes ADD CONSTRAINT dim_tempo_locacao_ft_aluguel_filmes_fk
+FOREIGN KEY (sk_tempo_locacao)
+REFERENCES dw.dim_tempo (sk_tempo)
+ON DELETE NO ACTION
+ON UPDATE NO ACTION
+NOT DEFERRABLE;
+
+ALTER TABLE dw.ft_aluguel_filmes ADD CONSTRAINT dim_tempo_devolucao_ft_aluguel_filmes_fk
+FOREIGN KEY (sk_tempo_devolucao)
+REFERENCES dw.dim_tempo (sk_tempo)
+ON DELETE NO ACTION
+ON UPDATE NO ACTION
+NOT DEFERRABLE;
+
+
 -- Checar tabelas criadas:
 select * from dw.dim_ator da ;
 select * from dw.dim_cliente dc ;
