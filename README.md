@@ -253,3 +253,5 @@ CALL truncar_dw();
 CALL carregar_dw();
 ```
 
+### Modelagem do Date Warehouse
+![Modelagem do Data Warehouse](images/modelagem_dw.JPG)
