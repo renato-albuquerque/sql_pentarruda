@@ -134,6 +134,7 @@ Obs.: Poderia ser criado schema: `oltp`. <br>
 GitHub / Treinamento_sql / scripts_sql / scripts_ddl_criacao_de_tabelas.sql <br> 
 
 2. Criar as tabelas: Rodar arquivo: scripts_ddl_criacao_de_tabelas.sql <br> 
+[Arquivo salvo na pasta do projeto.](sql_files/1.scripts_ddl_criacao_de_tabelas.sql) <br>
 
 3. Baixar arquivo no caminho: <br> 
 GitHub / Treinamento_sql / scripts_sql / scripts_insert_tabelas.sql <br> 
@@ -141,6 +142,8 @@ GitHub / Treinamento_sql / scripts_sql / scripts_insert_tabelas.sql <br>
 4. Popular as tabelas (Inserir os dados): Rodar arquivo: scripts_insert_tabelas.sql <br> 
 Obs.: Retirar de comentário (--) linha de código abaixo, para não ocorrer erro no INSERT INTO da tabela `payment`: <br>
 `set timezone = 'Europe/Minsk';` <br>
+[Arquivo salvo na pasta do projeto.](sql_files/2.scripts_insert_tabelas.sql) <br>
+
 
 ### Conectar Banco de Dados no SQL Power Architect
 Passos: <br>
