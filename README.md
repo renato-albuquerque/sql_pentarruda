@@ -284,3 +284,6 @@ Após conexão realizada, no Power BI escolher as tabelas do schema dw: <br>
 - ft_aluguel_filmes
 
 Clique em Carregar (ou Transformar dados, se quiser ajustar antes). Dados disponíveis para criação dos visuais.
+
+## Dashboard
+(Em desenvolvimento)
