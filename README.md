@@ -259,4 +259,12 @@ CALL carregar_dw();
 ```
 
 ### Modelagem do Date Warehouse
-![Modelagem do Data Warehouse](images/modelagem_dw.JPG)
+![Modelagem do Data Warehouse](images/modelagem_dw.JPG) <br>
+
+Tabelas disponíveis para o `dataviz:` <br>
+- dw.dim_ator;
+- dw.dim_cliente;
+- dw.dim_filme;
+- dw.dim_loja;
+- dw.dim_tempo dt ;
+- dw.ft_aluguel_filmes faf;
