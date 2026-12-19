@@ -268,3 +268,8 @@ Tabelas disponíveis para o `dataviz:` <br>
 - dw.dim_loja;
 - dw.dim_tempo dt ;
 - dw.ft_aluguel_filmes faf;
+
+### Dataviz
+Realizar conexão do `PostgreSQL` com o `Power BI`. <br>
+
+![Conexão bd PostgresSQL com Power BI](images/conexao_postgres_pbi.JPG) <br>
