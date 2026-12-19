@@ -269,7 +269,7 @@ Tabelas disponíveis para o `dataviz:` <br>
 - dw.dim_tempo dt ;
 - dw.ft_aluguel_filmes faf;
 
-### Dataviz com Power BI
+## Dataviz com Power BI
 Realizar conexão do `PostgreSQL` com o `Power BI`. <br>
 Realizar os passos abaixo no Power BI. <br>
 
@@ -285,5 +285,5 @@ Após conexão realizada, no Power BI escolher as tabelas do schema dw: <br>
 
 Clique em Carregar (ou Transformar dados, se quiser ajustar antes). Dados disponíveis para criação dos visuais.
 
-## Dashboard
+### Dashboard
 (Em desenvolvimento)
