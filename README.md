@@ -91,7 +91,7 @@ Obs.: Docker Desktop precisa está "rodando, running". <br>
 Resultado: Imagem criada no Docker Desktop. Checar no menu "Images". 
 
 ### Criar o container do Postgres
-Comando no PowerShell: docker run -d -p 5436:5432 -e POSTGRES_PASSWORD=123 -e POSTGRES_USER=postgres -e POSTGRES_DB=treinamento -e LANG=pt_BR.utf8 -e LC_ALL=pt_BR.UTF8 sql_pentarruda <br>
+Comando no PowerShell: docker run -d -p 5436:5432 -e POSTGRES_PASSWORD=*** -e POSTGRES_USER=postgres -e POSTGRES_DB=treinamento -e LANG=pt_BR.utf8 -e LC_ALL=pt_BR.UTF8 sql_pentarruda <br>
 Resultado: Container criado no Docker Desktop. Checar no menu "Containers". 
 
 ### Instalação Dbeaver
