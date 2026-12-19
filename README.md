@@ -185,6 +185,8 @@ END $$; -- Finaliza o bloco de código DO
 -- Resultado: Tabelas com dados populados na camada staging.
 ```
 
+[Arquivo salvo na pasta do projeto.](sql_files/3.staging_area.sql) <br>
+
 ## 7. Data Warehouse
 
 ### Dimensão Tempo (CREATE TABLE & INSERT INTO)
