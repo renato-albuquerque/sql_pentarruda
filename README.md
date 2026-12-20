@@ -10,13 +10,23 @@ Time envolvido: <br>
 ## ✅ 1. Arquitetura do Projeto
 ![imagem_arquitetura_projeto](images/arquitetura_projeto.jpg)
 
-## ✅ 2. Configuração inicial do projeto (Git & GitHub)
+## 🎯 2. Objetivo do Projeto
+Este projeto implementa, de ponta a ponta, uma solução de **Business Intelligence** para uma locadora de filmes, partindo de um banco de dados transacional (OLTP) até a entrega de indicadores para apoio à decisão. <br>
+
+O objetivo é demonstrar a construção de uma arquitetura analítica em camadas, aplicando boas práticas de engenharia e modelagem de dados:
+- **Ambiente reprodutível:** PostgreSQL em contêiner Docker, executado sobre WSL, com gerenciamento de dependências via `uv`.
+- **Staging Area:** cópia fiel dos dados de produção, gerada de forma dinâmica, para isolar o processamento analítico do ambiente transacional.
+- **Data Warehouse dimensional:** modelagem em esquema estrela, com cinco dimensões (tempo, cliente, filme, loja e ator) e a tabela fato de locações.
+- **Carga automatizada:** stored procedures que truncam e recarregam as camadas de staging e DW em ordem controlada.
+- **Camada de visualização:** conexão do DW ao Power BI ou outras ferramentas de visualização. Apresentado relatório gerencial de referência com os principais indicadores (receita, volume de locações, ticket médio, atrasos nas devoluções e desempenho por loja, categoria, filme e país).
+
+## ✅ 3. Configuração inicial do projeto (Git & GitHub)
 Passo a passo para criar o projeto com [uv](https://docs.astral.sh/uv/) e vinculá-lo a um repositório no GitHub.
 
-### 2.1. Criar a pasta do projeto
+### 3.1. Criar a pasta do projeto
 No Windows, crie a pasta que abrigará o projeto (ex.: `sql_pentarruda`).
 
-### 2.2. Inicializar o projeto com uv
+### 3.2. Inicializar o projeto com uv
 Abra o terminal dentro da pasta do projeto e execute:
 ```bash
 uv init
@@ -24,10 +34,10 @@ uv init
 
 Isso cria a estrutura básica (`pyproject.toml`, `main.py`, `README.md`, `.python-version`) e inicializa um repositório Git local.
 
-### 2.3. Criar o repositório no GitHub
+### 3.3. Criar o repositório no GitHub
 No GitHub, crie um novo repositório **vazio** (sem README, `.gitignore` ou licença), para evitar conflitos no primeiro push.
 
-### 2.4. Vincular a pasta local ao GitHub
+### 3.4. Vincular a pasta local ao GitHub
 No terminal, na pasta do projeto, seguir os passos do GitHub:
 ```bash
 git add .
@@ -37,7 +47,7 @@ git remote add origin https://github.com/renato-albuquerque/sql_pentarruda.git
 git push -u origin main
 ```
 
-### 2.5. Verificação
+### 3.5. Verificação
 Atualize a página do repositório no GitHub: os arquivos do projeto devem aparecer lá. Para conferir pelo terminal:
 ```bash
 git remote -v
@@ -45,17 +55,17 @@ git remote -v
 
 O resultado deve mostrar a URL do repositório para `fetch` e `push`.
 
-### 2.6 Fluxo de trabalho no dia a dia
+### 3.6 Fluxo de trabalho no dia a dia
 ```bash
 git add .
 git commit -m "descrição da alteração"
 git push
 ```
 
-### 2.7. Observações
+### 3.7. Observações
 - `uv add <pacote>` adiciona dependências Python ao projeto (ex.: `uv add pandas`).
 
-## ✅ 3. Preparação do Ambiente
+## ✅ 4. Preparação do Ambiente
 
 ### Instalação WSL (Windows Subsystem for Linux)
 É um recurso do Windows que permite executar um ambiente Linux de forma nativa no computador, sem precisar de uma máquina virtual separada. <br>
@@ -112,7 +122,7 @@ Ferramenta gráfica e de código aberto voltada para a modelagem de bancos de da
 Outra ferramenta para modelagem de dados: <br>
 [https://dbdiagram.io/home](https://dbdiagram.io/home)
 
-## ✅ 4. Levantamento de Requisitos
+## ✅ 5. Levantamento de Requisitos
 Módulo 2. <br>
 Canvas Model <br>
 1. Etapa Pessoas: Identificar Objetivos, Metas, Fórmulas, Envolvidos, Ações.
@@ -121,7 +131,7 @@ Canvas Model <br>
 4. Pré homologação dos dados (Dados Área x TI).
 5. 5W2H
 
-## ✅ 5. Banco de Dados de Produção 
+## ✅ 6. Banco de Dados de Produção 
 
 ### Popular Banco de Dados
 [Repositório GitHub, scripts para popular o bd.](https://github.com/kfreitasdev/Treinamento_sql) <br>
@@ -163,7 +173,7 @@ File >> User Preferences >> Local Drivers JDBC >> PostgreSQL >> Adicionar JAR >>
 Fechar SQL Power Architect. <br>
 Abrir SQL Power Architect. <br>
 
-## ✅ 6. Staging Area (Raw data)
+## ✅ 7. Staging Area (Raw data)
 
 ```
 -- Criação do schema staging
@@ -186,7 +196,7 @@ END $$; -- Finaliza o bloco de código DO
 
 [Arquivo salvo na pasta do projeto.](sql_files/3.staging_area.sql) <br>
 
-## ✅ 7. Data Warehouse
+## ✅ 8. Data Warehouse
 
 ### Dimensão Tempo (CREATE TABLE & INSERT INTO)
 [Passos no arquivo SQL: 4.Script_criacao_dimensao_tempo_dw.sql](sql_files/4.Script_criacao_dimensao_tempo_dw.sql)
@@ -268,7 +278,7 @@ Tabelas disponíveis para o `dataviz:` <br>
 - dw.dim_tempo dt ;
 - dw.ft_aluguel_filmes faf;
 
-## ✅ 8. Dataviz com Power BI
+## ✅ 9. Dataviz com Power BI
 Realizar conexão do `PostgreSQL` com o `Power BI`. <br>
 Realizar os passos abaixo no Power BI. <br>
 
