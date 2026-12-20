@@ -7,10 +7,10 @@ Time envolvido: <br>
 
 [Repositório Treinamento_sql | kfreitasdev](https://github.com/kfreitasdev/Treinamento_sql)
 
-## 1. Arquitetura do Projeto
+## ✅ 1. Arquitetura do Projeto
 ![imagem_arquitetura_projeto](images/arquitetura_projeto.jpg)
 
-## 2. Configuração inicial do projeto (Git & GitHub)
+## ✅ 2. Configuração inicial do projeto (Git & GitHub)
 Passo a passo para criar o projeto com [uv](https://docs.astral.sh/uv/) e vinculá-lo a um repositório no GitHub.
 
 ### 2.1. Criar a pasta do projeto
@@ -55,7 +55,7 @@ git push
 ### 2.7. Observações
 - `uv add <pacote>` adiciona dependências Python ao projeto (ex.: `uv add pandas`).
 
-## 3. Preparação do Ambiente
+## ✅ 3. Preparação do Ambiente
 
 ### Instalação WSL (Windows Subsystem for Linux)
 É um recurso do Windows que permite executar um ambiente Linux de forma nativa no computador, sem precisar de uma máquina virtual separada. <br>
@@ -112,7 +112,7 @@ Ferramenta gráfica e de código aberto voltada para a modelagem de bancos de da
 Outra ferramenta para modelagem de dados: <br>
 [https://dbdiagram.io/home](https://dbdiagram.io/home)
 
-## 4. Levantamento de Requisitos
+## ✅ 4. Levantamento de Requisitos
 Módulo 2. <br>
 Canvas Model <br>
 1. Etapa Pessoas: Identificar Objetivos, Metas, Fórmulas, Envolvidos, Ações.
@@ -121,7 +121,7 @@ Canvas Model <br>
 4. Pré homologação dos dados (Dados Área x TI).
 5. 5W2H
 
-## 5. Banco de Dados de Produção 
+## ✅ 5. Banco de Dados de Produção 
 
 ### Popular Banco de Dados
 [Repositório GitHub, scripts para popular o bd.](https://github.com/kfreitasdev/Treinamento_sql) <br>
@@ -144,7 +144,6 @@ Obs.: Retirar de comentário (--) linha de código abaixo, para não ocorrer err
 `set timezone = 'Europe/Minsk';` <br>
 [Arquivo salvo na pasta do projeto.](sql_files/2.scripts_insert_tabelas.sql) <br>
 
-
 ### Conectar Banco de Dados no SQL Power Architect
 Passos: <br>
 Conexões >> Adicionar conexão >> Nova conexão <br>
@@ -164,7 +163,7 @@ File >> User Preferences >> Local Drivers JDBC >> PostgreSQL >> Adicionar JAR >>
 Fechar SQL Power Architect. <br>
 Abrir SQL Power Architect. <br>
 
-## 6. Staging Area (Raw data)
+## ✅ 6. Staging Area (Raw data)
 
 ```
 -- Criação do schema staging
@@ -187,7 +186,7 @@ END $$; -- Finaliza o bloco de código DO
 
 [Arquivo salvo na pasta do projeto.](sql_files/3.staging_area.sql) <br>
 
-## 7. Data Warehouse
+## ✅ 7. Data Warehouse
 
 ### Dimensão Tempo (CREATE TABLE & INSERT INTO)
 [Passos no arquivo SQL: 4.Script_criacao_dimensao_tempo_dw.sql](sql_files/4.Script_criacao_dimensao_tempo_dw.sql)
@@ -258,7 +257,7 @@ CALL truncar_dw();
 CALL carregar_dw();
 ```
 
-### Modelagem do Date Warehouse
+### 🌟 Modelagem do Date Warehouse
 ![Modelagem do Data Warehouse](images/modelagem_dw.JPG) <br>
 
 Tabelas disponíveis para o `dataviz:` <br>
@@ -269,7 +268,7 @@ Tabelas disponíveis para o `dataviz:` <br>
 - dw.dim_tempo dt ;
 - dw.ft_aluguel_filmes faf;
 
-## Dataviz com Power BI
+## ✅ 8. Dataviz com Power BI
 Realizar conexão do `PostgreSQL` com o `Power BI`. <br>
 Realizar os passos abaixo no Power BI. <br>
 
@@ -291,5 +290,15 @@ O relatório gerencial em PDF foi gerado com o apoio do Claude (Anthropic) a par
 A camada de visualização (dataviz) pode ser implementada em **Power BI** ou em outras ferramentas de BI, como Metabase e Streamlit, reaproveitando as métricas e a estrutura do relatório de referência. <br>
 <br>
 [Relatório gerencial em PDF, insights](report/dashboard.pdf) <br>
+<br>
+Obs.: Dica de vídeo para análise de dados com Claude Code, Time Hashtag Treinamentos. <br>  
+[Como Analisar Dados com Claude (Passo a Passo Completo)](https://www.youtube.com/watch?v=tiTSq7gZFb0)
+<br>
+[End] 🎆
+<br>
+### 👍 Meus contatos
+- LinkedIn - [renato-malbuquerque](https://www.linkedin.com/in/renato-malbuquerque/)
+- GitHub - [renato-albuquerque](https://github.com/renato-albuquerque)
+- Discord - [Renato Albuquerque#0025](https://discordapp.com/users/992621595547938837)
 
 
