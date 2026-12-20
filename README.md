@@ -288,6 +288,6 @@ Clique em Carregar (ou Transformar dados, se quiser ajustar antes). Dados dispon
 ### Dashboard
 (Em desenvolvimento)
 
-[Insights to business report](report/dashboard.pdf) <br>
+![Insights to business report](report/dashboard.pdf) <br>
 
 
