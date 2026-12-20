@@ -286,8 +286,10 @@ Após conexão realizada, no Power BI escolher as tabelas do schema dw: <br>
 Clique em Carregar (ou Transformar dados, se quiser ajustar antes). Dados disponíveis para criação dos visuais.
 
 ### Dashboard
-(Em desenvolvimento)
-
-![Insights to business report](report/dashboard.pdf) <br>
+O relatório gerencial em PDF foi gerado com o apoio do Claude (Anthropic) a partir dos dados da camada DW (esquema estrela) e serve como **referência de insights e de layout** para a camada de visualização. Ele consolida os principais indicadores do negócio, como receita, volume de locações, ticket médio, taxa de atraso nas devoluções e desempenho por loja, categoria, filme e país do cliente. <br>
+<br>
+A camada de visualização (dataviz) pode ser implementada em **Power BI** ou em outras ferramentas de BI, como Metabase e Streamlit, reaproveitando as métricas e a estrutura do relatório de referência. <br>
+<br>
+[Relatório gerencial em PDF, insights](report/dashboard.pdf) <br>
 
 
