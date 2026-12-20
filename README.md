@@ -291,8 +291,9 @@ A camada de visualização (dataviz) pode ser implementada em **Power BI** ou em
 <br>
 [Relatório gerencial em PDF, insights](report/dashboard.pdf) <br>
 <br>
-Obs.: Dica de vídeo para análise de dados com Claude Code, Time Hashtag Treinamentos. <br>  
+Obs.: Dica de vídeo para análise de dados com Claude Code, Time Hashtag Treinamentos.
 [Como Analisar Dados com Claude (Passo a Passo Completo)](https://www.youtube.com/watch?v=tiTSq7gZFb0)
+<br>
 <br>
 [End] 🎆
 <br>
