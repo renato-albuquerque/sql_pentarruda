@@ -288,6 +288,6 @@ Clique em Carregar (ou Transformar dados, se quiser ajustar antes). Dados dispon
 ### Dashboard
 (Em desenvolvimento)
 
-![Modelagem do Data Warehouse](html_file/relatorio_locacao_filmes.html) <br>
+[Insights to business report](report/dashboard.pdf) <br>
 
 
